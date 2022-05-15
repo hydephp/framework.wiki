@@ -1,0 +1,1 @@
+Hyde internals use relative file paths for most things. They are then resolved through the Hyde::path() helper which turns them into absolute paths. Keep this in mind when passing paths around.
