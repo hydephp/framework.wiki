@@ -14,7 +14,7 @@ it does not make sense to keep patch versions in sync. Instead, here is what I a
 
 3. When I feel like the scope of the release is fulfilled, I update needed files in Hyde and tag a release there, incrementing the minor
    patch. Let's say that we have introduced 5 new patch tags in step 2: This means that changes made between Framework tag v0.20.0 and 
-   v0.20.5 will become the v0.21.0 release in Hyde.
+   v0.20.5 will become the v0.21.0 release in Hyde. The Framework patch release notes will then be merged into the Hyde minor release.
 
 *I should note that while in the v0.x series range I'm treating minor releases similarly to major ones, meaning that new features do not have to
 conform to backwards compatibility standards. Patch releases to Hyde/Hyde should be compatible however as I think that's good practise.
