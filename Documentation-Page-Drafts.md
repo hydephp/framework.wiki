@@ -22,3 +22,28 @@ need to include that in the path without a trailing slash.
 'site_url' => env('https://example.org'),
 'site_url' => env('https://example.org/blog'),
 ```
+
+
+### Pretty URLs (Links that do not end in .html)
+
+Introduced in v0.25.0, you can now enable "pretty URLs". When the setting
+is enabled, generated links in the compiled HTML site are without the
+`.html` extension. Since this breaks local browsing you can leave
+the setting disabled, and instead add the `--pretty-urls` flag
+when running the `php hyde build` command for deployment.
+
+
+
+```php
+'prettyUrls' => false,
+```
+
+
+### Generate sitemap.xml
+
+When enabled, a sitemap.xml will automatically be generated when you compile your static site.
+Note that this requires that a site_url is set!
+
+```php
+'generateSitemap' => true,
+```
