@@ -1,0 +1,16 @@
+Draft for the upcoming release notes
+
+
+## New Features
+
+### Adds sitemap.xml generation
+
+When a site_url is set, (and the feature is not disabled in the config), a sitemap.xml will automatically be generated during the static site building process.
+
+## Changes
+
+- `ext-simplexml` has been added as a requirement to `composer.json`
+- The order of page builders have been changed, so that Blade and Markdown pages are compiled first.
+  This allows you to browse the most common parts of the site (like the index page) while the other
+  pages are being generated.
+- Merge "Site URL Configuration" options. Please republish your configs.
