@@ -14,3 +14,4 @@ When a site_url is set, (and the feature is not disabled in the config), a sitem
   This allows you to browse the most common parts of the site (like the index page) while the other
   pages are being generated.
 - Merge "Site URL Configuration" options. Please republish your configs.
+- Remove @HydeConfigVersion annotation from config/hyde.php
