@@ -16,6 +16,11 @@ Note that this requires that a site_url is set!
 'generateRssFeed' => true, // Default is true
 ```
 
+A link to the RSS feed is automatically added to blog related pages, and the index page. See example of generated HTML:
+```html
+<link rel="alternate" type="application/rss+xml" title="HydePHP Canary RSS Feed" href="http://localhost:8080/feed.xml" />
+```
+
 ## Changes
 
 - `ext-simplexml` has been added as a requirement to `composer.json`
