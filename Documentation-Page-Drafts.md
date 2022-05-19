@@ -66,7 +66,7 @@ You can customize the output filename using the following:
 You can set the RSS channel description using the following:
 
 ```php // config/hyde.php
-'rssDescription' => 'A collection of articles and tutorials from my blog, // Example
+'rssDescription' => 'A collection of articles and tutorials from my blog', // Example
 ```
 
 If an rssDescription is not set one is created by appending "RSS Feed" to your site name.
