@@ -60,7 +60,7 @@ Note that this requires that a site_url is set!
 You can customize the output filename using the following:
 
 ```php // config/hyde.php
-'rssFilename' => 'feed.xml', // Default is feed.rss
+'rssFilename' => 'feed.rss', // Default is feed.xml
 ```
 
 You can set the RSS channel description using the following:
