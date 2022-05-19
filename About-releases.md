@@ -24,4 +24,4 @@ What do you think? Does this workflow make sense? Can we improve it? Let me know
 Also note that this is just until we hit v1.0. Once we do that we will adhere to the SemVer spec.
 
 
-EDIT: Having second thoughts about this, since possibly unstable releases should not end up on Packagist. Better to do what I'm doing now, having a working drafts document for the release notes. Alternatively, the working releases should be tagged as pre-releases.
+EDIT: Having second thoughts about this, since possibly unstable releases should not end up on Packagist. Better to do what I'm doing now, having a working drafts document for the release notes. Alternatively, the working releases should be tagged as pre-releases. They can also use a different non-patch tagging format, like v0.21.0-pre with additional pre-suffixes like v0.21.0-pre.2
