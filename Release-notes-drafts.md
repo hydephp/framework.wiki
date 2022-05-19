@@ -7,7 +7,7 @@ Draft for the upcoming release notes
 
 When a site_url is set, (and the feature is not disabled in the config), a sitemap.xml will automatically be generated during the static site building process.
 
-### RSS feed generation
+### Adds RSS feed generation
 
 When enabled, an RSS feed with your Markdown blog posts will be generated when you compile your static site.
 Note that this requires that a site_url is set!
