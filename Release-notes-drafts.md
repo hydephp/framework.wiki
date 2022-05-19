@@ -30,3 +30,7 @@ A link to the RSS feed is automatically added to blog related pages, and the ind
 - Merge "Site URL Configuration" options. Please republish your configs.
 - Remove @HydeConfigVersion annotation from config/hyde.php
 - Adds page slug property to BladePages for compatibility, fixing bug where Blade pages did not render the canonical link meta tag
+
+## Fixes
+
+* Fix bug where categorized documentation sidebar items were not sorted by @caendesilva in https://github.com/hydephp/framework/pull/422
