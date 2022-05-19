@@ -35,7 +35,7 @@ when running the `php hyde build` command for deployment.
 
 
 ```php
-'prettyUrls' => false,
+'prettyUrls' => false, // Default is false
 ```
 
 
@@ -44,6 +44,31 @@ when running the `php hyde build` command for deployment.
 When enabled, a sitemap.xml will automatically be generated when you compile your static site.
 Note that this requires that a site_url is set!
 
-```php
-'generateSitemap' => true,
+```php // config/hyde.php
+'generateSitemap' => true, // Default is true
 ```
+
+### RSS feed generation
+
+When enabled, an RSS feed with your Markdown blog posts will be generated when you compile your static site.
+Note that this requires that a site_url is set!
+
+```php // config/hyde.php
+'generateRssFeed' => true, // Default is true
+```
+
+You can customize the output filename using the following:
+
+```php // config/hyde.php
+'rssFilename' => 'feed.xml', // Default is feed.rss
+```
+
+You can set the RSS channel description using the following:
+
+```php // config/hyde.php
+'rssDescription' => 'A collection of articles and tutorials from my blog, // Example
+```
+
+If an rssDescription is not set one is created by appending "RSS Feed" to your site name.
+
+
