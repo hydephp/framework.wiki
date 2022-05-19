@@ -24,3 +24,4 @@ Note that this requires that a site_url is set!
   pages are being generated.
 - Merge "Site URL Configuration" options. Please republish your configs.
 - Remove @HydeConfigVersion annotation from config/hyde.php
+- Adds page slug property to BladePages for compatibility, fixing bug where Blade pages did not render the canonical link meta tag
